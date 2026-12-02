@@ -13,13 +13,23 @@ And also create a .gitignore file with the following
 ```
 .env
 .gitignore
+*.txt
 ```
 
 ## Getting data
 If there happens to be input data, use the following command
 
 ```
-py get_input_data.py {day}
+py get_input_data.py {DAY}
 ```
 
-This saves the input data as a text file so that you can read from it for your solution
+This saves the input data as the text file day1_input.txt so that you can read from it for your solution
+
+## Running solutions
+Solutions written as a Python file ```day{DAY}_solution.py``` runs using the following command
+
+```
+py day{DAY}_solution.py {parts}
+```
+
+For example: ```py day1_solution.py 1``` outputs part 1 of day 1 and ```py day5_solution.py 1 2``` prints part 1 and part 2 of day 5
