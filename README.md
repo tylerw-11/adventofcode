@@ -13,7 +13,8 @@ And also create a .gitignore file with the following
 ```
 .env
 .gitignore
-*.txt
+input/
+input/*
 ```
 
 ## Getting data
