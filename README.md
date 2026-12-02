@@ -13,7 +13,8 @@ And also create a .gitignore file with the following
 ```
 .env
 .gitignore
-*.txt
+input/
+input/*
 ```
 
 ## Getting data
@@ -23,7 +24,7 @@ If there happens to be input data, use the following command
 py get_input_data.py {DAY}
 ```
 
-This saves the input data as the text file day1_input.txt so that you can read from it for your solution
+This saves the input data as the text file day{DAY}_input.txt so that you can read from it for your solution
 
 ## Running solutions
 Solutions written as a Python file ```day{DAY}_solution.py``` runs using the following command
