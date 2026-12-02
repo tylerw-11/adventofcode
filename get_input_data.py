@@ -7,7 +7,7 @@ if __name__ == "__main__":
     load_dotenv()
     SESSION = os.getenv("SESSION_COOKIE")
     DAY = int(sys.argv[1])
-    FILE = f"day{DAY}_input.txt"
+    FILE = f"input/day{DAY}_input.txt"
     
     if not os.path.exists(FILE):
         req = urllib.request.Request(
