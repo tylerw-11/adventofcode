@@ -33,7 +33,7 @@ def part2(data: list[int]) -> int:
     return int(id1) * int(id2) * int(id3)
 
 if __name__ == "__main__":   
-    with open("day1_input.txt", "r") as f:
+    with open("input/day1_input.txt", "r") as f:
         data = [int(x) for x in f.read().strip().splitlines()]
 
     print(f"Called {sys.argv[0]} with arguments: {', '.join(sys.argv[1:])}")
