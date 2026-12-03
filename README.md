@@ -8,14 +8,6 @@ Make sure to create a .env file with the following inside
 SESSION_COOKIE={your session cookie}
 ```
 
-And also create a .gitignore file with the following
-
-```
-.env
-input/
-input/*
-```
-
 ## Getting data
 If there happens to be input data, use the following command
 
