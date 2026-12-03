@@ -1,5 +1,5 @@
-# adventofcode
-Solutions to the adventofcode challenges in Python
+# adventofcode2026
+Solutions to the adventofcode2026 challenges in Python
 
 ## Setting Up
 Make sure to create a .env file with the following inside
@@ -12,7 +12,6 @@ And also create a .gitignore file with the following
 
 ```
 .env
-.gitignore
 input/
 input/*
 ```
