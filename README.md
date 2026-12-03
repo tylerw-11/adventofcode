@@ -1,27 +1,28 @@
 # adventofcode2026
-Solutions to the adventofcode2026 challenges in Python
+Solutions to the adventofcode2026 challenges in Python!
 
 ## Setting Up
-Make sure to create a .env file with the following inside
+Make sure to create a .env file with the following inside,
 
-```
+`
 SESSION_COOKIE={your session cookie}
-```
+`
 
 ## Getting data
-If there happens to be input data, use the following command
+If there happens to be input data, use the following command,
 
-```
+`
 py get_input_data.py {DAY}
-```
+`
 
-This saves the input data as the text file day{DAY}_input.txt so that you can read from it for your solution
+This saves the input data as the text file day{DAY}_input.txt so that you can read from it for your solution.
 
 ## Running solutions
-Solutions written as a Python file ```day{DAY}_solution.py``` runs using the following command
+Solutions written as a Python file `day{DAY}_solution.py` runs using the following command,
 
-```
-py day{DAY}_solution.py {parts}
-```
+`
+py day{DAY}_solution.py {flags}
+`
 
-For example: ```py day1_solution.py 1``` outputs part 1 of day 1 and ```py day5_solution.py 1 2``` prints part 1 and part 2 of day 5
+### Flags
+`-v` - debugging mode
