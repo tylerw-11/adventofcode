@@ -21,7 +21,7 @@ This saves the input data as the text file day2_input.txt so that you can read f
 The solution is located in day2_solution.py, which runs using the following command,
 
 `
-py day{DAY}_solution.py {flags}
+py day2_solution.py {flags}
 `
 
 ### Flags
