@@ -18,7 +18,7 @@ py get_input_data.py {DAY}
 This saves the input data as the text file day{DAY}_input.txt so that you can read from it for your solution.
 
 ## Running solutions
-Solutions written as a Python file `day{DAY}_solution.py` runs using the following command,
+Each day has a solution written in day{DAY}_solution.py, which runs using the following command,
 
 `
 py day{DAY}_solution.py {flags}
